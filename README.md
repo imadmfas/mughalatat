@@ -6,7 +6,7 @@
 ## النشر على GitHub Pages
 1. أنشئ المستودع `mughalatat` وارفع محتويات هذا المجلد إلى الفرع الرئيسي.
 2. Settings ← Pages ← Source: Deploy from a branch ← main / root.
-3. يفتح الكتاب على: https://imadmfas.github.io/mughalatat/
+3. يفتح الكتاب على: https://mughalatat.murshiduk.com/
 
 ## البنية
 - `index.html` الصفحة الرئيسية.
